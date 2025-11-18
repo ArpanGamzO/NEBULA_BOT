@@ -1,34 +1,159 @@
-# Gradle files
-.gradle/
-build/
+<!--
+Project: Discord Bot Portfolio (HTML + CSS + JS)
+Files included below: index.html, style.css, script.js
+Copy these into Replit (or any static host). Uses Font Awesome for icons.
+-->--- index.html --- <!doctype html>
 
-# Local configuration file (sdk path, etc)
-local.properties
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Discord Bot — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <script src="https://kit.fontawesome.com/yourkitid.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <div class="logo">
+        <div class="logo-mark">N</div>
+        <div class="logo-text">NEBULΛ</div>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a class="btn ghost" href="#invite">Invite</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="toggle navigation">☰</button>
+    </div>
+  </nav>  <header id="home" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>NEBULΛ — Multipurpose Discord Bot</h1>
+        <p class="lead">A powerful multi-purpose Discord bot — security, moderation, tickets, giveaways and utilities built-in.</p>
+        <div class="hero-ctas">
+          <a class="btn primary" id="invite" href="#">Invite Bot</a>
+          <a class="btn outline" href="#">Join Support Server</a>
+        </div>
+        <div class="highlights">
+          <div class="badge">Fast</div>
+          <div class="badge">Secure</div>
+          <div class="badge">Reliable</div>
+        </div>
+      </div>
+      <div class="hero-preview">
+        <div class="card-preview">
+          <div class="card-header">Modules</div>
+          <ul class="module-list">
+            <li><i class="fa-solid fa-shield-halved"></i> Anti-Nuke</li>
+            <li><i class="fa-solid fa-ticket"></i> Ticket System</li>
+            <li><i class="fa-solid fa-gavel"></i> Moderation</li>
+            <li><i class="fa-solid fa-gift"></i> Giveaways</li>
+            <li><i class="fa-solid fa-cog"></i> Utilities</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>  <main>
+    <section id="features" class="features container">
+      <h2 class="section-title">Core Modules</h2>
+      <p class="section-sub">Five powerful modules built to keep your server safe and fun.</p>
+      <div class="grid">
+        <div class="feature-card">
+          <div class="icon-wrap"><i class="fa-solid fa-shield-halved"></i></div>
+          <h3>Anti-Nuke System</h3>
+          <p>Protects your server from mass deletes, bans, role dumps, and suspicious actions with detailed logs and rollback options.</p>
+        </div><div class="feature-card">
+      <div class="icon-wrap"><i class="fa-solid fa-ticket"></i></div>
+      <h3>Ticket System</h3>
+      <p>Robust ticketing with custom categories, staff roles, transcript export and reaction / button creation options.</p>
+    </div>
 
-# Log/OS Files
-*.log
+    <div class="feature-card">
+      <div class="icon-wrap"><i class="fa-solid fa-gavel"></i></div>
+      <h3>Moderation Tools</h3>
+      <p>Full moderation suite: mute, ban, kick, warn, softban and automod filters to keep chat clean.</p>
+    </div>
 
-# Android Studio generated files and folders
-captures/
-.externalNativeBuild/
-.cxx/
-*.aab
-*.apk
-output-metadata.json
+    <div class="feature-card">
+      <div class="icon-wrap"><i class="fa-solid fa-gift"></i></div>
+      <h3>Giveaway System</h3>
+      <p>Create timed giveaways, reroll winners, and manage multiple giveaways with role or reaction entry options.</p>
+    </div>
 
-# IntelliJ
-*.iml
-.idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
+    <div class="feature-card">
+      <div class="icon-wrap"><i class="fa-solid fa-cog"></i></div>
+      <h3>Utilities</h3>
+      <p>Useful tools: prefix changer, reminder, server info, user info, role info and many helpful commands.</p>
+    </div>
+  </div>
+</section>
 
-# Keystore files
-*.jks
-*.keystore
+<section id="about" class="about container">
+  <h2 class="section-title">About NEBULΛ</h2>
+  <p>NEBULΛ is built to provide server owners with security-first features while keeping community engagement high. It is lightweight, fast, and configurable to suit communities of all sizes.</p>
+  <div class="about-grid">
+    <div class="about-item"><i class="fa-regular fa-circle-check"></i><h4>Easy Setup</h4><p>Quick setup with recommended permissions and config commands.</p></div>
+    <div class="about-item"><i class="fa-regular fa-clock"></i><h4>Low Latency</h4><p>Optimized command handling and caching for instant responses.</p></div>
+    <div class="about-item"><i class="fa-regular fa-user"></i><h4>Active Support</h4><p>Support server with guides, FAQs and staff to help you onboard.</p></div>
+  </div>
+</section>
 
-# Google Services (e.g. APIs or Firebase)
-google-services.json
+  </main>  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> NEBULΛ. All rights reserved.</div>
+      <div class="socials">
+        <a href="#"><i class="fa-brands fa-discord"></i></a>
+        <a href="#"><i class="fa-brands fa-github"></i></a>
+      </div>
+    </div>
+  </footer>  <script src="script.js"></script></body>
+</html>--- style.css --- :root{ --bg:#07060a; --panel:#0f0e13; --muted:#9aa0a6; --accent:#ff2d55; /* neon red / --accent-2:#2e9bff; / neon blue */ --glass: rgba(255,255,255,0.03); --radius:14px; font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; } *{box-sizing:border-box} html,body{height:100%} body{ margin:0; background: radial-gradient(1200px 600px at 10% 10%, rgba(46,155,255,0.04), transparent), radial-gradient(900px 500px at 90% 90%, rgba(255,45,85,0.04), transparent), var(--bg); color:#e6e6e9; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; } .container{max-width:1100px;margin:0 auto;padding:20px} .nav{position:sticky;top:0;backdrop-filter: blur(6px);z-index:40} .nav-inner{display:flex;align-items:center;justify-content:space-between;padding:12px 0} .logo{display:flex;align-items:center;gap:10px} .logo-mark{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;font-size:18px;box-shadow:0 8px 30px rgba(46,155,255,0.08)} .logo-text{font-weight:700;letter-spacing:2px} .nav-links{list-style:none;display:flex;gap:18px;margin:0;padding:0;align-items:center} .nav-links a{color:var(--muted);text-decoration:none} .btn{padding:10px 16px;border-radius:10px;text-decoration:none;display:inline-block} .btn.ghost{border:1px solid rgba(255,255,255,0.06)} .btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent-2));box-shadow:0 8px 30px rgba(46,155,255,0.06);color:#fff} .btn.outline{border:1px solid rgba(255,255,255,0.06);color:var(--muted)} .nav-toggle{display:none;background:none;border:none;color:var(--muted);font-size:20px}
 
-# Android Profiling
-*.hprof
+.hero{padding:60px 0} .hero-inner{display:flex;gap:40px;align-items:center} .hero-text{flex:1} .hero h1{font-size:40px;margin:0 0 10px} .lead{color:var(--muted);margin:0 0 18px} .hero-ctas{display:flex;gap:12px;margin-bottom:14px} .highlights{display:flex;gap:10px} .badge{background:linear-gradient(90deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));padding:6px 10px;border-radius:999px;font-size:13px;color:var(--muted)}
+
+.hero-preview{width:320px} .card-preview{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:16px;border-radius:12px;box-shadow:0 10px 30px rgba(2,6,23,0.6)} .card-header{font-weight:700;margin-bottom:10px} .module-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px} .module-list li{display:flex;gap:12px;align-items:center;color:var(--muted)} .module-list i{width:34px;height:34px;border-radius:8px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));box-shadow:0 6px 18px rgba(46,155,255,0.03)}
+
+.section-title{text-align:center;margin:30px 0 6px;font-size:22px} .section-sub{text-align:center;color:var(--muted);margin-bottom:18px} .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px} .feature-card{background:var(--panel);padding:18px;border-radius:12px;box-shadow:0 6px 30px rgba(3,6,15,0.6);transition:transform .28s ease, box-shadow .28s ease} .feature-card:hover{transform:translateY(-8px);box-shadow:0 20px 50px rgba(0,0,0,0.6)} .icon-wrap{width:56px;height:56px;border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;background:linear-gradient(135deg,var(--accent-2),var(--accent));font-size:20px} .feature-card h3{margin:0 0 8px} .feature-card p{color:var(--muted);margin:0}
+
+.about{padding:30px 0} .about-grid{display:flex;gap:18px;margin-top:14px} .about-item{flex:1;background:var(--glass);padding:14px;border-radius:10px;text-align:center} .about-item h4{margin:8px 0}
+
+.footer{border-top:1px solid rgba(255,255,255,0.03);padding:20px 0;margin-top:30px} .footer-inner{display:flex;justify-content:space-between;align-items:center} .footer .socials a{margin-left:12px;color:var(--muted)}
+
+/* Responsive */ @media (max-width:900px){ .grid{grid-template-columns:repeat(2,1fr)} .hero-inner{flex-direction:column} .hero-preview{width:100%} } @media (max-width:600px){ .grid{grid-template-columns:1fr} .nav-links{display:none} .nav-toggle{display:block} }
+
+/* small neon accents */ .logo-mark, .icon-wrap{box-shadow:0 6px 30px rgba(255,45,85,0.08), inset 0 1px 0 rgba(255,255,255,0.02)}
+
+--- script.js --- // Small interactive behaviors document.addEventListener('DOMContentLoaded', () => { // fill year document.getElementById('year').textContent = new Date().getFullYear();
+
+// simple smooth scroll for nav links document.querySelectorAll('a[href^="#"]').forEach(a => { a.addEventListener('click', e => { const href = a.getAttribute('href'); if(href.length > 1) { e.preventDefault(); document.querySelector(href).scrollIntoView({behavior:'smooth'}); } }); });
+
+// mobile nav toggle const toggle = document.querySelector('.nav-toggle'); const navLinks = document.querySelector('.nav-links'); toggle?.addEventListener('click', () => { if(navLinks.style.display === 'flex') navLinks.style.display = 'none'; else navLinks.style.display = 'flex'; });
+
+// small entrance animations document.querySelectorAll('.feature-card').forEach((el, i) => { el.style.opacity = 0; el.style.transform = 'translateY(12px)'; setTimeout(() => { el.style.transition = 'all .55s cubic-bezier(.2,.9,.2,1)'; el.style.opacity = 1; el.style.transform = 'translateY(0)'; }, 120 * i); }); });
+
+--- Hosting Instructions (README) ---
+
+1. Replit: Create a new Repl -> select "HTML, CSS, JS" -> Replace index.html, style.css, script.js with above files -> Run.
+
+
+2. GitHub Pages: Push the three files to a GitHub repo, then in repo Settings -> Pages -> select branch main and / (root) -> Save. Your site will be live at https://<username>.github.io/<repo> within minutes.
+
+
+
+Optional: Replace the Font Awesome script tag with your own kit or use the CDN link:
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="..." crossorigin="anonymous" />Notes & next steps:
+
+To add real Invite / Support links, replace the href="#" buttons with the actual OAuth invite URL and Discord invite.
+
+If you want a React + Tailwind version, tell me and I'll produce a single-file React component.
+
+To include SVG icons instead of Font Awesome (no kit needed), I can swap them in.
+
+
+Enjoy — open the project files and run them.
